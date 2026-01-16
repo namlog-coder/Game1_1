@@ -1,0 +1,7 @@
+{
+  "name": "Game biện pháp 1",
+  "description": "An interactive and colorful counting game for kids (0-5) featuring animations, progress rewards, and voice guidance using Gemini TTS.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
